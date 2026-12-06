@@ -1,0 +1,14 @@
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+*.moved-aside
+.DS_Store
+
+# Local scratch
+_to_delete/
+*.bak*
+
+# Firebase config (keep out of git; add it locally in ios/)
+GoogleService-Info.plist
